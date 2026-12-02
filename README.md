@@ -37,6 +37,15 @@
 
 ---
 
+## Start here
+
+**Can the same edit to an AI model have different effects when a question is worded differently?** Paper 1 studies that question using one fixed transformer weight edit. The measured response changed across the tested prompt conditions. A follow-up tested 64 additional questions on the same model and edit.
+
+The measurement is a change in an output signal, not answer accuracy. This is an exploratory preprint, not peer reviewed; the result has not been replicated across models.
+
+- **[Explore the interactive Hugging Face Space](https://huggingface.co/spaces/Harmain1/fluid-tensors-paper1)** — compare recorded results and controls in your browser. No model inference is performed.
+- **[Read the paper](https://doi.org/10.5281/zenodo.24338059)** · **[Read the research article](https://harmain11.github.io/fluid-tensors/papers/one-frozen-edit.html)** · **[Reproduce the archived analysis](#reproduce-the-analysis)**
+- **Want to help?** Try the [replication challenge](docs/REPLICATION_CHALLENGE.md), report a reproducibility issue, or share a negative result. If the project is useful to you, a GitHub star helps you find it again.
 
 ## November 18, 2026 — Zenodo Version 3: new within-model GPU confirmation
 
